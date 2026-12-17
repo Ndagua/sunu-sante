@@ -45,7 +45,7 @@ def creer_consultation(id_patient, motif, date):
     }
 
 # --- FONCTION DE TEST CORRIGÉE ---
-if _name_ == "_main_":
+if __name__ == "__main__":
     print("--- Test du module structures.py (Compteurs Séparés) ---")
     
     # Test création patients (Devraient avoir les IDs 1 et 2)
