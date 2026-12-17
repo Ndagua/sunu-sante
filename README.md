@@ -9,9 +9,7 @@ consultations et statistiques sur la patientèle d'un centre de santé.
 
 💻 **Stack** : Python 3, module standard `datetime`, aucune bibliothèque externe
 
-<!-- TODO : ajouter une capture du terminal en action
 ![Capture du terminal](docs/capture-terminal.png)
--->
 
 ## 🎯 Ce que fait le projet
 
